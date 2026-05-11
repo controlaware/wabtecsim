@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Wabtec16V250Sim/1.0.0": {
+        "runtime": {
+          "Wabtec16V250Sim.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Wabtec16V250Sim/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
